@@ -1,6 +1,6 @@
 # Customizing This Workshop for Your Scenario
 
-This repo ships an "Acme Transport" reference scenario — a generic logistics example with carriers, shipments, and exception cases. It's deliberately built to be forked and rebranded for whatever customer or vertical you're walking into.
+This repo ships an "Acme Transport" reference scenario. It's a generic logistics example with carriers, shipments, and exception cases. It's deliberately built to be forked and rebranded for whatever customer or vertical you're walking into.
 
 The fastest path is to keep the app structure (8 milestones, presenter UI, validation gates, recovery rungs) and replace only the customer-specific story. Don't refactor into a fully config-driven framework until you've adapted it for two or three different scenarios and the repeating change points are obvious.
 
@@ -108,36 +108,36 @@ Use this as a planning map, not a blind global replacement. Review every change 
 
 ### App content
 
-- `client/src/content/exercises.ts` — milestone definitions, prompts, validation, recovery, artifacts, drivers, timing.
-- `client/src/content/talking-points.ts` — presenter notes by section.
-- `client/src/content/headlessStrategy.ts` — strategy map and customer takeaways.
-- `client/src/content/diagrams.ts` — ERD, architecture, and agent diagrams.
-- `client/src/content/evidenceReport.ts` — exported evidence report title and closing guidance.
+- `client/src/content/exercises.ts`: milestone definitions, prompts, validation, recovery, artifacts, drivers, timing.
+- `client/src/content/talking-points.ts`: presenter notes by section.
+- `client/src/content/headlessStrategy.ts`: strategy map and customer takeaways.
+- `client/src/content/diagrams.ts`: ERD, architecture, and agent diagrams.
+- `client/src/content/evidenceReport.ts`: exported evidence report title and closing guidance.
 
 ### App shell and reference panels
 
-- `client/src/components/BrandHeader.tsx` — logos, header title, subtitle.
-- `client/src/sections/00-Landing.tsx` — hero title, shared control surface copy, summary language.
-- `client/src/sections/05-WrapUp.tsx` — handoff copy, artifact names, next modules.
-- `client/src/reference/*` — MCP, customer infrastructure, Headless 360, skills, and setup explanations.
-- `client/src/theme.ts` — `brandPrimary` and `brandAccent` color tokens.
-- `client/index.html` — page title and social metadata.
+- `client/src/components/BrandHeader.tsx`: logos, header title, subtitle.
+- `client/src/sections/00-Landing.tsx`: hero title, shared control surface copy, summary language.
+- `client/src/sections/05-WrapUp.tsx`: handoff copy, artifact names, next modules.
+- `client/src/reference/*`: MCP, customer infrastructure, Headless 360, skills, and setup explanations.
+- `client/src/theme.ts`: `brandPrimary` and `brandAccent` color tokens.
+- `client/index.html`: page title and social metadata.
 
 ### Prompt and continuation material
 
-- `prompts/` — milestone prompt source files (00 → 07, plus the React variant `06-react-transport-hub.md`).
-- `labs/` — post-workshop continuation modules.
-- `scripts/validate-*.sh` — validation commands and object/permission names.
+- `prompts/`: milestone prompt source files (00 → 07, plus the React variant `06-react-transport-hub.md`).
+- `labs/`: post-workshop continuation modules.
+- `scripts/validate-*.sh`: validation commands and object/permission names.
 
 ### Branding, server, and deploy
 
-- `public/assets/brand/` — customer and harness logos.
-- `server/index.ts` — login page title, logo pairing, default `SITE_USER` if needed.
-- `app.json` — app name and description.
-- `Procfile` — normally unchanged.
-- `README.md` — overview, workshop flow, customer-specific notes.
-- `CASE_STUDY.md` — replace with your own outcome story.
-- `AGENTS.md` — project-specific build rules.
+- `public/assets/brand/`: customer and harness logos.
+- `server/index.ts`: login page title, logo pairing, default `SITE_USER` if needed.
+- `app.json`: app name and description.
+- `Procfile`: normally unchanged.
+- `README.md`: overview, workshop flow, customer-specific notes.
+- `CASE_STUDY.md`: replace with your own outcome story.
+- `AGENTS.md`: project-specific build rules.
 
 ## Validation checklist
 

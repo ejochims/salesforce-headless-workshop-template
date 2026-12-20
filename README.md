@@ -2,11 +2,11 @@
 
 > Build a custom-branded React app on live Salesforce data in under an hour, using a coding agent.
 
-**🔗 [Try the live demo →](https://salesforce-headless-workshop-17750d05ecdb.herokuapp.com/)**
+**[Try the live demo](https://salesforce-headless-workshop-17750d05ecdb.herokuapp.com/)**
 
 ![Workshop landing page](docs/screenshots/landing.png)
 
-This repo is a workshop microsite (Vite + React) plus a copy-ready prompt library that walks an agent through an end-to-end build path, from environment setup to a custom-branded React app deployed onto Salesforce via the Multi-Framework beta. It ends with a record-triggered Flow that sends one Salesforce write to two surfaces with no middleware.
+This repo is a workshop microsite (Vite + React) plus a copy-ready prompt library that walks an agent through an end-to-end build path, from environment setup to a custom-branded React app deployed onto Salesforce via the Multi-Framework beta. It ends with a record-triggered Flow that sends one Salesforce write to a Lightning dashboard and the React app, with no middleware.
 
 The scenario is **Acme Transport** (carriers, shipments and exception cases). It's generic on purpose, so the build patterns carry over to your own industry.
 
@@ -32,13 +32,13 @@ Each milestone card carries a copy-ready prompt, expected artifacts, validation 
 
 ## What you'll learn
 
-- **Code Puppy harness mechanics**: local agent loop, MCP server bindings, prompt → tool → file flow.
+- **Code Puppy harness mechanics**: the local agent loop, MCP server bindings, and how a prompt turns into tool calls and files.
 - **Salesforce CLI + skills**: using [`forcedotcom/sf-skills`](https://github.com/forcedotcom/sf-skills) workflows for objects, fields, LWC, FlexiPage, Flow, deploy, and data.
 - **Multi-Framework React beta**: scaffolding a UI bundle, deploying via `sf project deploy start`, and reading live Salesforce data through `@salesforce/sdk-data` and the GraphQL UI API.
 - **Prompt engineering for build agents**: dry-run guardrails, deploy sanitization, layout idempotency, FLS-before-seed ordering.
 - **Platform trial workflow**: the React beta runs in a Salesforce Platform trial today (Developer Edition picks it up at Summer '26 GA on July 9, 2026); the workshop covers signup, `test.salesforce.com` auth, and the one-time Multi-Framework Setup toggle.
 
-The build patterns (preflight, dry-run guardrails, FLS-before-seed ordering, layout sanitization, and deploy → assign → seed → verify) work in any agent harness with shell and file tools, such as Cursor, Aider, Cline or Claude Code. The workshop was tested with Code Puppy, so the steps name it, but the prompts don't depend on it.
+The build patterns (preflight, dry-run guardrails, FLS-before-seed ordering, layout sanitization, and the order deploy, assign, seed, verify) work in any agent harness with shell and file tools, such as Cursor, Aider, Cline or Claude Code. The workshop was tested with Code Puppy, so the steps name it, but the prompts don't depend on it.
 
 ## Quickstart
 
@@ -65,9 +65,9 @@ Then:
 
 ## Adapting for your scenario
 
-The Acme Transport scenario is intentionally generic so the patterns transplant. To rebrand for your own customer or vertical, see [`CUSTOMIZE.md`](./CUSTOMIZE.md). It covers:
+The Acme Transport scenario is generic so the patterns carry over. To rebrand for your own customer or vertical, see [`CUSTOMIZE.md`](./CUSTOMIZE.md). It covers:
 
-- The customer story (carriers/shipments → whatever your domain uses)
+- The customer story (swap carriers and shipments for whatever your domain uses)
 - Brand swap (colors, header, app name)
 - Permission set + queue API names
 - Prompts and validation scripts
